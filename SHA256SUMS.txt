@@ -1,0 +1,2 @@
+239bf253f1eed30ad9ca32e88175cf5de0336ab850b21b0f60a874350cd967ff  Project-Phoenix-Tauri-macOS-arm64.dmg
+53a04992c7db3143e9b67e48c4d2e073429d3d61d2993fb3a80af01ae7fb1e89  Project-Phoenix-Tauri-Windows-x64-Setup.exe

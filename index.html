@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Project Phoenix is a desktop app for chatting with local AI and discussing your files on macOS and Windows.">
+<meta name="theme-color" content="#fbf9f6">
+<title>Project Phoenix — Local AI for your desktop</title>
+<link rel="icon" href="phoenix.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header wrap">
+  <a class="brand" href="#top"><img src="phoenix.png" alt="" width="38" height="38">Project Phoenix</a>
+  <nav aria-label="Main navigation"><a href="#features">Features</a><a class="nav-download" href="#downloads">Downloads</a></nav>
+</header>
+<main id="top">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Community Edition</p>
+    <h1 id="hero-title">Local AI for<br><em>your desktop.</em></h1>
+    <p>Chat with models on your computer, ask questions about your files, and come back to your conversations whenever you need them.</p>
+    <a class="button" href="#downloads">Download Phoenix</a>
+    <small>macOS Apple silicon and Windows x64</small>
+  </div>
+  <figure class="preview">
+    <div class="app-window">
+      <div class="titlebar"><img src="phoenix.png" width="24" height="24" alt=""><b>Project Phoenix</b><span>Running locally</span></div>
+      <div class="app-content">
+        <aside><strong>New chat</strong><span>Recents</span><span class="active-chat">Trip notes</span><span class="local-models">Local models</span></aside>
+        <div class="app-chat">
+          <span class="file">trip-notes.pdf</span>
+          <p class="question">When do we leave on Sunday?</p>
+          <p class="answer">The train leaves at <strong>9:15 AM</strong>. Your notes suggest getting to the station by 8:45 AM.</p>
+          <div class="composer"><span>Message Phoenix…</span><div><b>Attach Files</b><b>Attach Folder</b></div></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Illustrative chat with a local PDF</figcaption>
+  </figure>
+</section>
+<section id="features" class="features wrap" aria-labelledby="features-title">
+  <h2 id="features-title">Built for working with local AI</h2>
+  <div class="feature-grid">
+    <article><h3>Choose your model</h3><p>Download and switch between supported Ollama models from the built-in library.</p></article>
+    <article><h3>Bring your files</h3><p>Attach files or folders containing text, code, PDFs with selectable text, Word documents, and images. Use a vision model for images.</p></article>
+    <article><h3>Pick up where you left off</h3><p>Reopen past conversations from the sidebar. Phoenix stores chat history on your computer.</p></article>
+  </div>
+</section>
+<section id="downloads" class="downloads wrap" aria-labelledby="download-title">
+  <div class="download-panel">
+    <p class="eyebrow">Version 0.2.0</p>
+    <h2 id="download-title">Get Project Phoenix</h2>
+    <p>Install <a href="https://ollama.com/download">Ollama</a> and start it before launching Phoenix. On first launch, open <strong>Local models</strong> to download a model.</p>
+    <div class="download-grid">
+      <article><h3>macOS</h3><p>Apple silicon · DMG · 146 MiB</p><a class="button" href="https://github.com/koolname99/project-phoenix-downloads/releases/download/v0.2.0/Project-Phoenix-Tauri-macOS-arm64.dmg">Download for macOS</a><p>Open the DMG and drag Phoenix into Applications. This build has an ad hoc signature and has not been notarized by Apple.</p></article>
+      <article><h3>Windows</h3><p>x64 · Setup installer · 113 MiB</p><a class="button" href="https://github.com/koolname99/project-phoenix-downloads/releases/download/v0.2.0/Project-Phoenix-Tauri-Windows-x64-Setup.exe">Download for Windows</a><p>Run Setup to install Phoenix and add a Start menu shortcut. The installer is unsigned.</p></article>
+    </div>
+    <a href="SHA256SUMS.txt" download>SHA-256 checksums</a>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span>Project Phoenix</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

@@ -10,10 +10,10 @@
 
 | Platform | Installer | Installation |
 | --- | --- | --- |
-| macOS · Apple silicon | [Download DMG](https://github.com/koolname99/project-phoenix-downloads/releases/download/v0.2.0/Project-Phoenix-Tauri-macOS-arm64.dmg) | Open the DMG and drag Project Phoenix into Applications. |
-| Windows · x64 | [Download Setup](https://github.com/koolname99/project-phoenix-downloads/releases/download/v0.2.0/Project-Phoenix-Tauri-Windows-x64-Setup.exe) | Run Setup, then open Project Phoenix from the Start menu. |
+| macOS · Apple silicon | [Download DMG](https://github.com/koolname99/project-phoenix-downloads/releases/latest/download/Project-Phoenix-Tauri-macOS-arm64.dmg) | Open the DMG and drag Project Phoenix into Applications. |
+| Windows · x64 | [Download Setup](https://github.com/koolname99/project-phoenix-downloads/releases/latest/download/Project-Phoenix-Tauri-Windows-x64-Setup.exe) | Run Setup, then open Project Phoenix from the Start menu. |
 
-[Release notes and SHA-256 checksums](https://github.com/koolname99/project-phoenix-downloads/releases/tag/v0.2.0)
+[Release notes and SHA-256 checksums](https://github.com/koolname99/project-phoenix-downloads/releases/latest)
 
 ## What you can do
 

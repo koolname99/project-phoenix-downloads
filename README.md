@@ -17,15 +17,17 @@
 
 ## What you can do
 
-- **Chat with local models.** Download and switch between supported Ollama models in Phoenix.
-- **Ask questions about your files.** Attach files or folders with text, source code, searchable PDFs, Word documents (.docx), or images. For images, select Qwen3-VL 2B.
+- **Chat with local models.** Download Qwen 2.5 0.5B directly in Phoenix. Once the model is installed, text chat works offline.
+- **Ask questions about your files.** Attach files or folders with text, source code, searchable PDFs, Word documents (.docx), or images. For images, start Ollama and select Qwen3-VL 2B.
 - **Reopen past conversations.** Phoenix stores chat history on your computer.
 
 ## Get started
 
-1. Install and start [Ollama](https://ollama.com/download).
-2. Install and open Project Phoenix.
-3. Open **Local models**, download a model, and start a chat. Use **Attach Files** or **Attach Folder** to add context.
+1. Install and open Project Phoenix.
+2. Open **Local models** and download **Qwen 2.5 0.5B** (491 MB).
+3. Start a chat. Use **Attach Files** or **Attach Folder** to add context.
+
+For image chat and additional models, install and start [Ollama](https://ollama.com/download).
 
 > [!NOTE]
 > The macOS build uses an ad hoc signature and has not been notarized by Apple. The Windows Setup installer is unsigned.
